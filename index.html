@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Grand Birthday Surprise for Bondu!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="backgroundMusic" loop>
+        <source src="birthday_song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="step active" id="step1">
+        <div class="welcome-card">
+            <h1 class="welcome-title">You've got a surprise, Bondu!</h1>
+            <p class="welcome-message">Click below to start your birthday journey...</p>
+            <button id="startButton" class="action-button">Start the Celebration!</button>
+        </div>
+    </div>
+
+    <div class="step" id="step2">
+        <div class="envelope-container" id="envelopeContainer">
+            <div class="envelope">
+                <div class="envelope-back"></div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal"></div>
+            </div>
+            <p class="click-instruction">Click the envelope!</p>
+        </div>
+    </div>
+
+    <div class="step" id="step3">
+        <div class="letter-container" id="letterContainer">
+            <div class="letter">
+                <p>Dear Megha,</p>
+                <p>You're a cloud, floating through my life. Bumble brought us together, and even though my phone barely stays alive, our connection grows stronger with just 10 minutes on a 5% charge.</p>
+                <p>Remember my bowling question? It didn't strike a chord, but that magical night opened our hearts like never before.</p>
+                <p>Yesterday, when we finally met, it felt like we'd known each other for ages. I brainstormed endlessly, wondering what gift could impress you.</p>
+                <p>Then came that unforgettable kiss, leaving me at a loss for words.</p>
+                <p>One question remains unanswered: enduku abbe intha cute nuvu? Fly with me to the USA, na?</p>
+                <p>"If you were a vegetable, you'd be a cool cucumber. Let's create memories sweeter than cotton candy and wilder than roller coasters. Your smile gives me chills, and your eyes make my heart skip a beat. I'm completely captivated."</p>
+                <p>Yours,</p>
+                <p>Uggu</p>
+                <button id="unfoldButton" class="action-button">Unfold My Surprise!</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="step" id="step4">
+        <div class="celebration-container">
+            <div class="fireworks-container"></div>
+            <div class="confetti-cannon-container"></div>
+            <div class="balloons-container"></div>
+
+            <div class="celebration-card">
+                <p class="sub-greeting">To my Bondu,</p>
+                <h1 class="main-greeting typewriter-text" id="finalGreeting">Happy Birthday,</h1>
+                <h2 class="recipient-name">Bondu!</h2>
+                <div class="cake-container">
+                    <div class="cake">
+                        <div class="plate"></div>
+                        <div class="layer layer-bottom"></div>
+                        <div class="layer layer-middle"></div>
+                        <div class="layer layer-top"></div>
+                        <div class="icing"></div>
+                        <div class="drip drip1"></div>
+                        <div class="drip drip2"></div>
+                        <div class="drip drip3"></div>
+                        <div class="candle">
+                            <div class="flame" id="candleFlame"></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="final-wish">May this year bring you endless laughter, sweet surprises, and all the love you deserve. I'm so grateful to have you in my life, today and every day.</p>
+                <p class="signature">With all my love <span class="heart-icon"></span></p>
+                <button id="nextSurpriseButton" class="action-button surprise-next-button">One More Surprise →</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="step" id="step5">
+        <div class="choice-container">
+            <h2 class="choice-title">One last surprise... choose wisely 😉</h2>
+            <div class="choice-options">
+                <div class="choice-card" data-choice="bag">
+                    <div class="choice-emoji">👜</div>
+                    <p>Bag</p>
+                </div>
+                <div class="choice-card" data-choice="dress">
+                    <div class="choice-emoji">👗</div>
+                    <p>Dress</p>
+                </div>
+            </div>
+            <button id="confirmChoiceButton" class="action-button">Confirm</button>
+            <p id="choiceFeedback" class="choice-feedback"></p>
+            <button id="revealMemoriesButton" class="action-button memories-reveal-button">Open Our Memories 💕</button>
+        </div>
+    </div>
+
+    <div class="step" id="step6">
+        <div class="memories-container">
+            <h2 class="memories-title">A Few of My Favorite Moments With You</h2>
+            <div class="polaroid-gallery">
+                <div class="polaroid polaroid-1">
+                    <img src="images/photo1.png" alt="Us together">
+                    <p class="polaroid-caption">the day it all began</p>
+                </div>
+                <div class="polaroid polaroid-2">
+                    <img src="images/photo2.png" alt="Us together">
+                    <p class="polaroid-caption">under our favorite tree</p>
+                </div>
+                <div class="polaroid polaroid-3">
+                    <img src="images/photo3.png" alt="Us together">
+                    <p class="polaroid-caption">just us, always</p>
+                </div>
+            </div>
+            <p class="memories-note">Here's to a thousand more moments like these. Happy Birthday, Bondu. I love you. <span class="heart-icon"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
